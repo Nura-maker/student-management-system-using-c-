@@ -271,7 +271,6 @@ void countStudents(){
 int main(){
     int choice;
     do{
-        cout<<"\n===== STUDENT MANAGEMENT SYSTEM =====\n";
         cout<<"\n";
         cout<<"==========================================\n";
         cout<<"    Student Record Management System\n";

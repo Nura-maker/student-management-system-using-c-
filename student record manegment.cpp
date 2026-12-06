@@ -272,6 +272,10 @@ int main(){
     int choice;
     do{
         cout<<"\n===== STUDENT MANAGEMENT SYSTEM =====\n";
+        cout<<"\n";
+        cout<<"==========================================\n";
+        cout<<"    Student Record Management System\n";
+        cout<<"==========================================\n";
         cout<<"1. Add at Beginning\n";
         cout<<"2. Add at End\n";
         cout<<"3. Insert at Position\n";
@@ -283,6 +287,8 @@ int main(){
         cout<<"9. Count Students\n";
         cout<<"0. Exit\n";
         cout<<"Choice: ";
+        cout<<"==========================================\n";
+        cout<<"Enter your choice: ";
         cin>>choice;
 
         switch(choice){

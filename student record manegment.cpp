@@ -50,7 +50,7 @@
 //- It is suitable for managing student records.
 
 //## Conclusion
-//his project demonstrates how a Doubly Linked List can be used to manage student information efficiently through insertion, deletion, searching, updating, counting, and traversal operations while maintaining unique student IDs.
+//this project demonstrates how a Doubly Linked List can be used to manage student information efficiently through insertion, deletion, searching, updating, counting, and traversal operations while maintaining unique student IDs.
 
 #include <iostream>
 #include <string>

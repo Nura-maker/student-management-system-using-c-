@@ -1,10 +1,3 @@
-
-   //         NAME            ID
-//       SAMUEL AGUMAS       1604782
-  //     NUREDIN USMAN       1702494          
-
-
-
 //# Student Record Management System Using Doubly Linked List
 
  //Project Description
@@ -65,11 +58,12 @@ struct Student{
 
 struct Node{
     Student data;
+
     Node *prev,*next;
 };
 
 Node *head=NULL,*tail=NULL;
-
+//DublicateID()Function
 bool duplicateID(int id){
     Node *temp=head;
     while(temp){
@@ -78,7 +72,7 @@ bool duplicateID(int id){
     }
     return false;
 }
-
+//Input Student() Function
 Student inputStudent(){
     Student s;
     cout<<"ID: ";
@@ -97,7 +91,7 @@ Student inputStudent(){
     cin>>s.gpa;
     return s;
 }
-
+//Add beginning() Function
 void addBeginning(){
     Student s=inputStudent();
     if(s.id==-1) return;
@@ -109,7 +103,7 @@ void addBeginning(){
     }
     cout<<"Student Added.\n";
 }
-
+//Add End()Function
 void addEnd(){
     Student s=inputStudent();
     if(s.id==-1) return;
@@ -121,7 +115,7 @@ void addEnd(){
     }
     cout<<"Student Added.\n";
 }
-
+//Insert Position() Function
 void insertPosition(){
     int pos;
     cout<<"Position: ";
@@ -153,7 +147,7 @@ void insertPosition(){
     }
     cout<<"Student Inserted.\n";
 }
-
+//Display Function
 void displayForward(){
     if(!head){
         cout<<"List Empty.\n";
@@ -187,7 +181,7 @@ void displayBackward(){
     }
     cout<<endl;
 }
-
+//Search function
 void searchStudent(){
     int id;
     cout<<"Enter ID: ";
@@ -206,7 +200,7 @@ void searchStudent(){
     }
     cout<<"Student Not Found.\n";
 }
-
+//Update ()Function
 void updateStudent(){
     int id;
     cout<<"Enter ID: ";
@@ -228,7 +222,7 @@ void updateStudent(){
     }
     cout<<"Student Not Found.\n";
 }
-
+//Delete() Function
 void deleteStudent(){
     int id;
     cout<<"Enter ID: ";
@@ -257,7 +251,7 @@ void deleteStudent(){
     }
     cout<<"Student Not Found.\n";
 }
-
+//Count() Function
 void countStudents(){
     int count=0;
     Node *temp=head;
@@ -267,7 +261,7 @@ void countStudents(){
     }
     cout<<"Total Students: "<<count<<endl;
 }
-
+//Main() Function
 int main(){
     int choice;
     do{
